@@ -1,0 +1,9 @@
+Elastic BeanStalk URL: http://cloud-image-filter-dev.us-east-1.elasticbeanstalk.com/
+
+
+Some Examples:
+http://cloud-image-filter-dev.us-east-1.elasticbeanstalk.com/filteredimage?image_url=https://upload.wikimedia.org/wikipedia/commons/b/bd/Golden_tabby_and_white_kitten_n01.jpg
+http://cloud-image-filter-dev.us-east-1.elasticbeanstalk.com/filteredimage?image_url=https://images.unsplash.com/photo-1507149833265-60c372daea22
+http://cloud-image-filter-dev.us-east-1.elasticbeanstalk.com/filteredimage?image_url=https://images.unsplash.com/photo-1500530855697-b586d89ba3ee
+http://cloud-image-filter-dev.us-east-1.elasticbeanstalk.com/filteredimage?image_url=https://images.unsplash.com/photo-1493246507139-91e8fad9978e
+http://cloud-image-filter-dev.us-east-1.elasticbeanstalk.com/filteredimage?image_url=https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e
